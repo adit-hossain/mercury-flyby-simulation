@@ -1,13 +1,15 @@
 # Mercury Flyby Simulation
 
-I built a Python simulation of a spacecraft passing Mercury for UBC EOSC 211, Computer Methods in Earth, Ocean and Atmospheric Sciences. I tested how frequently the model needed to update the spacecraft’s position to produce a stable estimate of closest approach.
+I built a Python simulation of a spacecraft passing Mercury for UBC EOSC 211. I implemented the trajectory calculation and tested how the time step affected the estimated closest approach.
 
-## What I contributed
+![Independent example showing the simulated trajectory and how the closest approach varies across time steps](flyby-demo.png)
 
-I implemented the trajectory calculation and compared runs at different time steps. I used NumPy and Matplotlib to inspect the trajectory and communicate how the estimate changed. The project taught me to check whether a numerical result depends on the resolution I chose before interpreting it.
+## Run the portfolio example
 
-## Course credit
+Install the dependencies with `python -m pip install -r requirements.txt`. Open [the notebook](flyby-demo.ipynb) and Run All, or run [the Python script](simulate_flyby.py) with `python simulate_flyby.py`. The script recreates the chart and [comparison table](time-step-comparison.csv).
 
-UBC EOSC 211 provided the lab context. This README is a post-course reflection on my individual contribution. The submitted solution, lab materials, and outputs are kept outside this repository.
+This independently written, AI-assisted post-course demonstration uses illustrative Mercury-like inputs and a velocity Verlet integrator. Its 18,000-second scenario produced a minimum sampled altitude of 1,593.936 km at a 5-second time step. The estimate was 18.347 km higher at 300 seconds. The finest run is the numerical reference for this comparison. Gravity comes from a stationary central mass, and the simulated minimum can fall between samples.
 
-[Read my portfolio case study](https://kaziadithossain.com/projects/spacecraft-flybys) · [UBC EOSC 211](https://www.eoas.ubc.ca/node/261)
+The original EOSC 211 work used a different fixed-step method and scenario. The submitted code, course instructions, and original lab outputs are kept outside this repository. I credit UBC EOSC 211 for the original lab context.
+
+[Original portfolio case study and explorer](https://kaziadithossain.com/projects/spacecraft-flybys) · [UBC EOSC 211](https://www.eoas.ubc.ca/node/261)
