@@ -1,0 +1,5 @@
+time_step_s,minimum_sampled_altitude_km,difference_from_finest_run_km
+300,1612.283,18.347
+120,1596.005,2.069
+30,1594.281,0.345
+5,1593.936,0.000
